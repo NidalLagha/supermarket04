@@ -1,0 +1,261 @@
+/* ===== Reset & Base Styles ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+    direction: rtl;
+  }
+  
+  body {
+    background: #f9fafb;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #0d47a1;
+    transition: color 0.3s ease;
+  }
+  a:hover {
+    color: #42a5f5;
+  }
+  
+  /* ===== Container ===== */
+  .container {
+    background: #fff;
+    max-width: 1100px;
+    width: 100%;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+  }
+  
+  /* ===== Typography ===== */
+  h1, h2, h3 {
+    color: #0d47a1;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  
+  h1 {
+    font-size: 2.7rem;
+    text-align: center;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  h3 {
+    font-size: 1.4rem;
+  }
+  
+  /* ===== Buttons ===== */
+  .button, button, .btn {
+    display: inline-block;
+    background-color: #0d47a1;
+    color: #fff;
+    padding: 8px 20px;
+    font-weight: 600;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    user-select: none;
+    margin: 5px 3px;
+  }
+  
+  .button:hover, button:hover, .btn:hover {
+    background-color: #42a5f5;
+  }
+  
+  .button.cancel, .btn.cancel {
+    background-color: #d32f2f;
+  }
+  .button.cancel:hover, .btn.cancel:hover {
+    background-color: #a70000;
+  }
+  
+  .button.deliver, .btn.deliver {
+    background-color: #388e3c;
+  }
+  .button.deliver:hover, .btn.deliver:hover {
+    background-color: #1b5e20;
+  }
+  
+  /* ===== Table ===== */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+  }
+  
+  th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+    color: #0d47a1;
+  }
+  
+  th {
+    background-color: #0d47a1;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+  
+  /* ===== Forms ===== */
+  input[type="text"], input[type="number"], select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #42a5f5;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+    color: #0d47a1;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+    text-align: right;
+    margin-bottom: 20px;
+  }
+  
+  input[type="text"]:focus, input[type="number"]:focus, select:focus {
+    border-color: #0d47a1;
+    box-shadow: 0 0 8px rgba(13, 71, 161, 0.5);
+    background-color: #e3f2fd;
+  }
+  
+  /* ===== Search Box ===== */
+  .search-box {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .search-box form {
+    display: inline-flex;
+    width: 100%;
+    max-width: 450px;
+    gap: 10px;
+  }
+  
+  .search-box input[type="text"] {
+    flex: 1;
+  }
+  
+  .search-box button {
+    padding: 12px 25px;
+    border-radius: 50px;
+    border: none;
+    background: linear-gradient(135deg, #0d47a1, #42a5f5);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .search-box button:hover {
+    box-shadow: 0 6px 20px rgba(13, 71, 161, 0.6);
+    transform: scale(1.05);
+  }
+  
+  /* ===== Lists ===== */
+  .category-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    margin-bottom: 40px;
+    padding: 0;
+  }
+  
+  .category-list li a {
+    padding: 12px 25px;
+    background: #0d47a1;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(13, 71, 161, 0.4);
+    transition: background 0.3s, transform 0.3s;
+    display: inline-block;
+  }
+  
+  .category-list li a:hover, .category-list li a:focus {
+    background: #42a5f5;
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(66, 165, 245, 0.6);
+  }
+  
+  /* ===== Product Grid ===== */
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+    gap: 25px;
+  }
+  
+  .product-card {
+    background: #e3f2fd;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(13, 71, 161, 0.1);
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #0d47a1;
+    text-align: right;
+    cursor: default;
+  }
+  
+  .product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(13, 71, 161, 0.3);
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-bottom: 3px solid #0d47a1;
+    border-radius: 10px;
+  }
+  
+  .product-card h3 {
+    font-size: 1.2rem;
+    margin: 15px 0 10px;
+  }
+  
+  .product-card p {
+    margin: 5px 0;
+    font-weight: 600;
+  }
+  
+  /* ===== Order Items Table ===== */
+  .order-items {
+    background: #f0f8ff;
+    margin-bottom: 20px;
+  }
+  
+  /* ===== Responsive ===== */
+  @media (max-width: 768px) {
+    .container {
+      padding: 20px 15px;
+    }
+    .product-card img {
+      height: 140px;
+    }
+    .search-box form {
+      flex-direction: column;
+    }
+    .search-box button {
+      width: 100%;
+      padding: 12px 0;
+    }
+    .category-list {
+      gap: 15px;
+    }
+  }
+  
